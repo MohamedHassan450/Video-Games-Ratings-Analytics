@@ -1,6 +1,6 @@
 # 📊 Copilot Manager Request Dashboard
 
-![WhatsApp Image 2025-08-17 at 18 53 15_7a942185](https://github.com/user-attachments/assets/aedd0abb-5e40-4ae7-ba63-880365070146)
+![WhatsApp Image 2025-08-17 at 19 02 27_318f8936](https://github.com/user-attachments/assets/e6cb7223-3f39-4e43-a0de-910a7445bb01)
 
 This repository contains a dashboard project created as part of a **training exercise**. The main purpose was to practice:  
 
